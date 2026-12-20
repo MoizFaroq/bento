@@ -83,7 +83,7 @@ const ProjectItem = ({
           onMouseEnter={handleMouseEnter}
           onMouseLeave={handleMouseLeave}
         >
-          {linkIcon && (
+          {linkIcon && project?.url && (
             <Image
               src={linkIcon}
               width={16}
