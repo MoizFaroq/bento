@@ -66,12 +66,17 @@ const ProjectItem = ({
         ref={containerRef}
       >
         {/* Title */}
-        <h3 className='overflow-hidden font-heading text-2xl font-normal leading-[100%]'>
+        <h3 className='overflow-hidden text-left font-heading text-2xl font-normal leading-[100%]'>
           <span className='work-heading block pb-[2px]'>{project?.title}</span>
+          {project?.description && (
+            <span className='mt-2 block font-body text-sm leading-[130%] opacity-80'>
+              {project.description}
+            </span>
+          )}
         </h3>
         {/* Arrow Link */}
         <a
-          href={project?.url}
+          href={project?.url || undefined}
           target='_blank'
           rel='noopener noreferrer'
           className={'pointer-events-auto inline-block px-2'}
@@ -92,7 +97,7 @@ const ProjectItem = ({
 
       {/* Thumbnail */}
       <a
-        href={project?.url}
+        href={project?.url || undefined}
         target='_blank'
         rel='noopener noreferrer'
         onMouseEnter={handleMouseEnter}
@@ -102,7 +107,7 @@ const ProjectItem = ({
         {project?.media && (
           <Image
             src={project.media}
-            alt='bride and groom'
+            alt={project?.title}
             fill={true}
             className='object-cover transition-transform duration-700 ease-out hover:scale-105'
             priority={index === 0 ? true : false}
