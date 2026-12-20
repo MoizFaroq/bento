@@ -1,35 +1,34 @@
 {
   "nav": {
-    "logo": "Moiz Farooq| FullStack Developer, Generative AI, NLP, Data Science |" ,
-    
+    "logo": "Moiz Farooq | MSc AI · LLM Evaluation · AI Governance",
     "links": [
       {
         "title": "LinkedIn",
         "url": "https://www.linkedin.com/in/moiz-farooq-609758227/"
       },
       {
-        "title": "PROJECTS",
-        "url": "https://www.linkedin.com/in/moiz-farooq-609758227/"        
+        "title": "Github",
+        "url": "https://github.com/MoizFaroq"
       },
       {
-          "title": "Github",
-          "url": "https://github.com/MoizFaroq"
+        "title": "Email",
+        "url": "mailto:moizfrq98@gmail.com"
       }
     ]
   },
 
   "intro": {
-    "description": "I'm a FullStack Developer, Generative AI, NLP, Data Science",
-    "heading": "Building the <span class='italic'> future </span> one line of code at a Time.",
+    "description": "MSc Artificial Intelligence student at BTU Cottbus-Senftenberg · Berlin",
+    "heading": "Making AI <span class='italic'>reliable</span>, one evaluation at a time.",
     "icon": "/icons/intro-icon.svg"
   },
-   
+
   "portrait": {
     "image": "/portrait.png"
   },
 
   "about": {
-    "text": "Dynamic web developer with a passion for crafting seamless, interactive user experiences. Combining the power of React.js and Next.js with sleek designs using Tailwind, CSS and SCSS, bringing a clean, responsive touch to every project. With expertise in frontend animations using Framer Motion, ensuring each interaction is smooth, engaging, and memorable. Having a strong foundation in backend development with PHP, enabling me to create full-stack solutions. ",
+    "text": "MSc Artificial Intelligence student (BTU Cottbus-Senftenberg) with three years of enterprise IT, infrastructure and network experience, most recently in J.P. Morgan's Berlin office via a service provider. I build and evaluate local LLM applications, automate IT work with Python and analyse data with SQL and Power BI. I am preparing for ISACA CISA and studying AI governance (EU AI Act, NIST AI RMF, ISO 42001).",
     "icon": "/icons/about-icon.svg"
   },
 
@@ -37,54 +36,79 @@
     "label": "Have some questions?",
     "heading": "Contact <span class='italic'>me</span>",
     "linkIcon": "/icons/arrow-icon.svg",
-    "email": "hello@rauftech.com"
+    "email": "moizfrq98@gmail.com"
   },
 
   "work": {
     "projects": [
-
       {
-        "title": "VehiclePlate Recognition RaspberryPi ",
+        "title": "LLM German Tutor & Benchmark",
+        "description": "Local tutor with Ollama, tested on Falko-MERLIN learner data: 93% correct error verdicts, 21 of 29 explanations fully correct.",
+        "url": "",
+        "media": "/llm-tutor.png"
+      },
+      {
+        "title": "AI Governance & Risk",
+        "description": "EU AI Act, NIST AI RMF, ISO 42001; CISA in preparation.",
+        "url": "",
+        "media": "/governance.png"
+      },
+      {
+        "title": "Agentic Career Assistant",
+        "description": "Designed predictive, generative and agentic parts with KPIs and guardrails (Aspire Leaders Program).",
+        "url": "",
+        "media": "/agentic.png"
+      },
+      {
+        "title": "Inventory Reconciliation Script",
+        "description": "Python tool that compares system export and stockroom count and flags 4 kinds of issues.",
+        "url": "",
+        "media": "/inventory.png"
+      },
+      {
+        "title": "Power BI + SQL Analysis",
+        "description": "Power BI dashboard (Power Query, DAX) and PostgreSQL customer shopping analysis.",
+        "url": "",
+        "media": "/powerbi.png"
+      },
+      {
+        "title": "Network Deployment Lead",
+        "description": "Led 9 engineers on a Verizon network project; templates cut reporting time by 35%.",
+        "url": "",
+        "media": "/network.jpeg"
+      },
+      {
+        "title": "Vehicle Plate Recognition (Raspberry Pi)",
         "url": "",
         "media": "/nlp.jpg"
       },
       {
-        "title": "Network Engineer Project", 
-        "url": "",
-        "media": "/network.jpeg"
-
-      },
-            
-      {
         "title": "Churn Prediction Model",
         "url": "",
         "media": "/gui.png"
-
       },
       {
-        "title": "Intelligent Mirror RaspberryPi",
+        "title": "Intelligent Mirror (Raspberry Pi)",
         "url": "",
         "media": "/intelligent.png"
-
       }
     ],
-    "linkIcon": "/icons/arrow-icon-black.svg"  
+    "linkIcon": "/icons/arrow-icon-black.svg"
   },
 
- 
   "socials": {
     "links": [
       {
-        "title": "Figma",
-        "url": ""
+        "title": "LinkedIn",
+        "url": "https://www.linkedin.com/in/moiz-farooq-609758227/"
       },
       {
-        "title": "Instagram",
-        "url": ""
+        "title": "Github",
+        "url": "https://github.com/MoizFaroq"
       },
       {
-        "title": "Twitter",
-        "url": ""
+        "title": "Email",
+        "url": "mailto:moizfrq98@gmail.com"
       }
     ]
   }
