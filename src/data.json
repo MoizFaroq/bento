@@ -39,7 +39,7 @@
       {
         "title": "LLM German Tutor & Benchmark",
         "description": "Local tutor with Ollama, tested on Falko-MERLIN learner data: 93% correct error verdicts, 21 of 29 explanations fully correct.",
-        "url": "",
+        "url": "https://github.com/MoizFaroq/llm-german-tutor-benchmark",
         "media": "/llm-tutor.png"
       },
       {
