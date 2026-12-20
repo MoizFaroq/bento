@@ -16,29 +16,24 @@
       }
     ]
   },
-
   "intro": {
     "description": "MSc Artificial Intelligence student at BTU Cottbus-Senftenberg · Berlin",
     "heading": "Making AI <span class='italic'>reliable</span>, one evaluation at a time.",
     "icon": "/icons/intro-icon.svg"
   },
-
   "portrait": {
     "image": "/portrait.png"
   },
-
   "about": {
-    "text": "MSc Artificial Intelligence student (BTU Cottbus-Senftenberg) with three years of enterprise IT, infrastructure and network experience, most recently in J.P. Morgan's Berlin office via a service provider. I build and evaluate local LLM applications, automate IT work with Python and analyse data with SQL and Power BI. I am preparing for ISACA CISA and studying AI governance (EU AI Act, NIST AI RMF, ISO 42001).",
+    "text": "MSc AI student at BTU Cottbus-Senftenberg with three years of enterprise IT and network experience, most recently in J.P. Morgan's Berlin office via a service provider. I build and evaluate local LLM apps, automate IT work with Python and study AI governance (EU AI Act, NIST AI RMF, ISO 42001).",
     "icon": "/icons/about-icon.svg"
   },
-
   "contact": {
     "label": "Have some questions?",
     "heading": "Contact <span class='italic'>me</span>",
     "linkIcon": "/icons/arrow-icon.svg",
     "email": "moizfrq98@gmail.com"
   },
-
   "work": {
     "projects": [
       {
@@ -52,6 +47,12 @@
         "description": "EU AI Act, NIST AI RMF, ISO 42001; CISA in preparation.",
         "url": "",
         "media": "/governance.png"
+      },
+      {
+        "title": "AI Certificates",
+        "description": "OpenAI AI Foundations; Anthropic AI Fluency, Model Context Protocol and Build with Claude API; IBM Scalable Data Science.",
+        "url": "",
+        "media": "/certs.png"
       },
       {
         "title": "Agentic Career Assistant",
@@ -95,7 +96,6 @@
     ],
     "linkIcon": "/icons/arrow-icon-black.svg"
   },
-
   "socials": {
     "links": [
       {
