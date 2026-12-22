@@ -38,7 +38,7 @@
     "projects": [
       {
         "title": "LLM German Tutor & Benchmark",
-        "description": "Local tutor with Ollama, tested on Falko-MERLIN learner data: 93% correct error verdicts, 21 of 29 explanations fully correct.",
+        "description": "Local tutor with Ollama. Gemma 12B chosen from 8 local models (36/36 mistakes found, 83% fully correct explanations); on Falko-MERLIN learner data: 93% correct error verdicts.",
         "url": "https://github.com/MoizFaroq/llm-german-tutor-benchmark",
         "media": "/llm-tutor.png"
       },
